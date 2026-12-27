@@ -3,8 +3,8 @@
 Веб-приложение интернет-магазина электроники и бытовой техники, разработанное на фреймворке **Laravel 10**
 
 
-email: admin@example.com
-password: admin
+email: `admin@example.com`
+password: `admin`
 
 запустить сайт: php artisan serve
 
