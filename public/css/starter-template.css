@@ -1,0 +1,189 @@
+/* Убираем скругления и тени Bootstrap */
+.btn, .form-control, .thumbnail, .badge, .panel, .pagination > li > a, .pagination > li > span {
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+/* Базовый каркас */
+html, body { height: 100%; }
+
+body {
+    display: flex;
+    flex-direction: column;
+    background: #707070;
+    color: #000;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+.container { flex: 1 0 auto; }
+.starter-template { padding: 50px 0; text-align: center; }
+.starter-template > h1 { margin: 0 0 30px; font-size: 42px; font-weight: 800; letter-spacing: -0.03em; color: #fff; text-align: left; }
+
+table { text-align: left; }
+div.form-inline form { display: inline; }
+
+/* Черная двухэтажная шапка */
+.site-header { background: #000; border-bottom: 1px solid #262626; }
+.header-top { padding: 30px 0; text-align: center; border-bottom: 1px solid #1a1a1a; }
+.site-brand { color: #fff; font-size: 42px; font-weight: 800; line-height: 1.1; letter-spacing: -0.03em; user-select: none; }
+
+.site-header .navbar-inverse { background: #000; border: none; margin: 0; min-height: 48px; }
+.header-nav-wrapper { position: relative; display: flex; align-items: center; justify-content: center; }
+.main-center-nav { float: none !important; display: flex; margin: 0 auto; }
+.auth-nav { position: absolute; right: 0; margin: 0 !important; display: flex; }
+
+.navbar-inverse .navbar-nav > li > a {
+    color: #d4d4d4;
+    font-weight: 700;
+    padding: 14px 15px;
+    transition: 0.15s ease;
+}
+
+.navbar-inverse .navbar-nav > li > a:hover,
+.navbar-inverse .navbar-nav > li > a:focus,
+.navbar-inverse .navbar-nav > .active > a:hover,
+.navbar-inverse .navbar-nav > li > a.nav-login-btn:hover {
+    background: #707070 !important;
+    border-color: #707070 !important;
+    color: #fff !important;
+}
+
+.navbar-inverse .navbar-nav > .active > a,
+.navbar-inverse .navbar-nav > .active > a:focus {
+    background: #fff !important;
+    color: #000 !important;
+    font-weight: 800;
+}
+
+.navbar-inverse .navbar-nav > li > a.nav-login-btn {
+    background: #fff !important;
+    color: #000 !important;
+    font-weight: 800;
+    padding: 8px 20px;
+    margin: 5px 0;
+    border: 1px solid #fff;
+}
+
+/* Кнопки и поля ввода */
+.btn {
+    background: #000 !important;
+    border: 1px solid #000 !important;
+    color: #fff !important;
+    font-weight: 700;
+    transition: 0.15s ease;
+}
+
+.btn:hover, .btn:focus, .btn:active {
+    background: #707070 !important;
+    border-color: #707070 !important;
+    color: #fff !important;
+}
+
+.form-control { border: 1px solid #000; font-weight: 700; color: #000; }
+.form-control:focus { border-color: #000; outline: none; }
+
+/* Фильтры */
+div.filters {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 18px 20px;
+    margin-bottom: 30px;
+    background: #fff;
+    border: 1px solid #000;
+}
+
+.filter-prices, .filter-checkboxes, .filter-buttons { display: flex; align-items: center; }
+.filter-prices { gap: 12px; }
+.filter-checkboxes { gap: 20px; }
+.filter-buttons { gap: 8px; }
+.filter-buttons .btn { padding: 6px 20px; }
+
+.filter-prices label, .filter-checkboxes label { display: flex; align-items: center; margin: 0; font-weight: 700; color: #000; }
+.filter-prices label { gap: 8px; white-space: nowrap; }
+.filter-checkboxes label { gap: 6px; cursor: pointer; user-select: none; }
+.filter-prices input.form-control { width: 90px; height: 34px; padding: 4px 10px; }
+.filter-checkboxes input[type="checkbox"] { margin: 0; width: 16px; height: 16px; accent-color: #000; cursor: pointer; }
+
+/* Сетка и карточки товаров */
+.row { display: flex; flex-wrap: wrap; }
+.row > [class*='col-'] { display: flex; flex-direction: column; margin-bottom: 28px; }
+
+div.thumbnail {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 0;
+    border: 1px solid #000;
+    background: #fff;
+    position: relative;
+    transition: border-color 0.15s ease;
+}
+
+div.thumbnail:hover { border-color: #fff; }
+div.thumbnail img { height: 220px; width: 100%; padding: 20px; object-fit: contain; background: #fff; }
+
+div.thumbnail .caption {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: space-between;
+    padding: 18px;
+    border-top: 1px solid #e5e5e5;
+    background: #fff;
+    text-align: left;
+}
+
+div.thumbnail .caption h3 { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; margin: 0 0 10px; color: #000; }
+.card-properties { margin-bottom: 16px; font-size: 14px; font-weight: 700; color: #333; }
+.card-properties p { margin-bottom: 4px; }
+.card-properties span { color: #000; font-weight: 800; }
+.card-price { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; color: #000; margin-bottom: 14px; }
+.card-actions { display: flex; gap: 8px; }
+.card-actions .btn { flex: 1; }
+
+/* Цветные бейджи */
+div.labels { position: absolute; top: 12px; left: 12px; z-index: 2; text-align: left; }
+div.labels span.badge { display: inline-block; margin: 0 4px 4px 0; padding: 5px 8px; font-size: 11px; font-weight: 700; }
+span.badge.badge-success { color: #fff; background: #28a745; }
+span.badge.badge-warning { color: #000; background: #ffc107; }
+span.badge.badge-danger { color: #fff; background: #dc3545; }
+
+/* Пагинация */
+.pagination > li > a,
+.pagination > li > span,
+.pagination > .disabled > a:hover,
+.pagination > .disabled > span:hover {
+    color: #fff !important;
+    background: #000 !important;
+    border: 1px solid #000 !important;
+    font-weight: 700;
+}
+
+.pagination > li > a:hover,
+.pagination > li > span:hover,
+.pagination > .active > a,
+.pagination > .active > span {
+    background: #707070 !important;
+    border-color: #000 !important;
+    color: #fff !important;
+}
+
+/* Черный футер */
+footer {
+    flex-shrink: 0;
+    padding: 45px 0 50px;
+    color: #a3a3a3;
+    background: #000;
+    border-top: 1px solid #262626;
+    text-align: center;
+}
+
+.footer-stack { display: flex; flex-direction: column; align-items: center; gap: 28px; }
+.footer-block { max-width: 640px; }
+footer .footer-title { color: #fff; font-weight: 800; font-size: 20px; letter-spacing: -0.02em; margin-bottom: 8px; text-transform: uppercase; }
+footer .footer-text { color: #e5e5e5; font-weight: 600; font-size: 16px; line-height: 1.6; margin: 0; }
+.footer-bottom { margin-top: 32px; padding-top: 24px; border-top: 1px solid #262626; color: #a3a3a3; font-size: 16px; font-weight: 700; }

@@ -1,0 +1,131 @@
+/* Контейнер обзора заказа в стиле карточки товара */
+.order-panel {
+    background-color: #ffffff !important;
+    padding: 40px 45px !important;
+    margin-top: 20px;
+    border-left: 6px solid #404040 !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    color: #111111 !important;
+}
+
+/* Черный акцентный бейдж сверху (как категория в карточке товара) */
+.order-badge {
+    display: inline-block;
+    background-color: #000000;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    padding: 6px 12px;
+    margin-bottom: 14px;
+}
+
+/* Крупный заголовок заказа */
+.order-panel h1 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #000000 !important;
+    margin: 0 0 20px 0 !important;
+    letter-spacing: -0.5px;
+}
+
+/* Информация о покупателе с разделителем в тон фона сайта (#404040) */
+.order-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 14px 18px;
+    margin-bottom: 25px;
+    background-color: #f7f7f7;
+    border-left: 3px solid #404040;
+    font-size: 15px;
+    color: #404040;
+}
+
+.order-meta p {
+    margin: 0 !important;
+    color: #404040 !important;
+}
+
+.order-meta b {
+    color: #000000;
+    font-weight: 700;
+}
+
+/* Таблица товаров в заказе */
+.order-table {
+    width: 100%;
+    margin-bottom: 0 !important;
+    border-collapse: collapse;
+}
+
+.order-table thead th {
+    border-top: none !important;
+    border-bottom: 2px solid #404040 !important;
+    color: #404040 !important;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 12px 15px !important;
+    font-weight: 700;
+}
+
+.order-table tbody td {
+    vertical-align: middle !important;
+    padding: 18px 15px !important;
+    border-top: none !important;
+    border-bottom: 1px solid #e5e5e5 !important;
+    color: #111111 !important;
+    font-size: 15px;
+}
+
+/* Ссылка и картинка товара */
+.order-product-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    color: #000000 !important;
+    font-weight: 600;
+    text-decoration: none !important;
+    transition: opacity 0.2s;
+}
+
+.order-product-link:hover {
+    opacity: 0.7;
+}
+
+.order-product-link img {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+    border: 1px solid #404040;
+    padding: 4px;
+    background: #ffffff;
+}
+
+/* Бейдж количества в фирменном цвете #404040 */
+.order-qty-badge {
+    display: inline-block;
+    background-color: #404040 !important;
+    color: #ffffff !important;
+    font-weight: 700;
+    padding: 5px 12px;
+    font-size: 14px;
+}
+
+/* Итоговая строка */
+.order-total-row td {
+    border-bottom: none !important;
+    padding-top: 24px !important;
+    padding-bottom: 5px !important;
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    color: #404040 !important;
+}
+
+.order-total-sum {
+    font-size: 24px !important;
+    font-weight: 800 !important;
+    color: #000000 !important;
+}

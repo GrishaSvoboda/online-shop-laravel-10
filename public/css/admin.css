@@ -1,0 +1,213 @@
+/* Убираем скругления везде */
+*,
+*::before,
+*::after {
+    border-radius: 0 !important;
+}
+
+/* Высота одиночных выпадающих списков */
+div.input-group select.form-control:not([multiple]) {
+    height: 34px !important;
+}
+
+/* Фон страницы и заголовки */
+body {
+    background-color: #404040 !important;
+    color: #ffffff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #ffffff;
+}
+
+/* Полностью черная верхняя шапка */
+.navbar-laravel,
+.navbar-default {
+    background-color: #000000 !important;
+    border-color: #000000 !important;
+}
+
+.navbar-laravel .navbar-brand,
+.navbar-laravel .navbar-nav > li > a,
+.navbar-laravel .nav-link,
+.navbar-default .navbar-brand,
+.navbar-default .navbar-nav > li > a {
+    color: #ffffff !important;
+    transition: 0.2s;
+}
+
+.navbar-laravel .navbar-brand:hover,
+.navbar-laravel .navbar-nav > li > a:hover,
+.navbar-laravel .nav-link:hover,
+.navbar-default .navbar-brand:hover,
+.navbar-default .navbar-nav > li > a:hover {
+    color: #cccccc !important;
+}
+
+/* Выпадающее меню пользователя */
+.dropdown-menu {
+    background-color: #1a1a1a !important;
+    border: 1px solid #333333;
+}
+
+.dropdown-menu .dropdown-item {
+    color: #ffffff !important;
+}
+
+.dropdown-menu .dropdown-item:hover {
+    background-color: #333333 !important;
+}
+
+/* Таблицы, карточки и панели */
+.table,
+.card,
+.panel,
+.panel-default {
+    background-color: #ffffff !important;
+    color: #212529 !important;
+    border: none !important;
+}
+
+.table {
+    overflow: hidden;
+}
+
+.panel h1,
+.panel h2,
+.panel h3,
+.panel p,
+.panel th,
+.panel td,
+.card .form-group.row label,
+.card .input-group.row label {
+    color: #212529 !important;
+}
+
+.card-header {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+    font-weight: bold;
+}
+
+/* Поля ввода и раскрывающиеся списки */
+.form-control,
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+textarea,
+select {
+    color: #212529 !important;
+    background-color: #ffffff !important;
+}
+
+select option {
+    background-color: #404040 !important;
+    color: #ffffff !important;
+}
+
+/* Выравнивание строк и подписей в формах */
+.input-group.row,
+.form-group.row {
+    margin-bottom: 15px !important;
+    align-items: center;
+}
+
+.input-group.row label,
+.form-group.row label {
+    color: #ffffff;
+    font-weight: 500;
+    margin-bottom: 0;
+}
+
+/* Синий цвет галочек и кнопок загрузки файлов */
+input[type="checkbox"] {
+    accent-color: #337ab7 !important;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+label.btn-file,
+.btn-default.btn-file {
+    background-color: #337ab7 !important;
+    border-color: #2e6da4 !important;
+    color: #ffffff !important;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+label.btn-file:hover,
+.btn-default.btn-file:hover {
+    background-color: #286090 !important;
+    border-color: #204d74 !important;
+}
+
+/* Черно-серая пагинация */
+.pagination > li > a,
+.pagination > li > span,
+.page-item .page-link {
+    background-color: #000000 !important;
+    border-color: #000000 !important;
+    color: #ffffff !important;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.pagination > li > a:hover,
+.pagination > li > span:hover,
+.page-item .page-link:hover {
+    background-color: #222222 !important;
+    border-color: #000000 !important;
+}
+
+.pagination > .active > a,
+.pagination > .active > span,
+.pagination > .active > a:hover,
+.pagination > .active > span:hover,
+.page-item.active .page-link {
+    background-color: #6c757d !important;
+    border-color: #000000 !important;
+}
+
+.pagination > .disabled > span,
+.pagination > .disabled > a,
+.page-item.disabled .page-link {
+    background-color: #000000 !important;
+    border-color: #000000 !important;
+    color: #777777 !important;
+}
+
+/* Кнопки действий в таблицах в один ряд */
+.table .btn-group {
+    white-space: nowrap !important;
+}
+
+.table .btn-group .btn {
+    margin-right: 4px;
+    float: none !important;
+}
+
+.table .btn-group .btn:last-child {
+    margin-right: 0;
+}
+
+/* Черная кнопка «Открыть» без зеленого свечения при фокусе и нажатии */
+.table .btn-group a.btn-success:first-child {
+    background-color: #000000 !important;
+    border-color: #000000 !important;
+    color: #ffffff !important;
+    box-shadow: none !important;
+    outline: none !important;
+    transition: 0.2s;
+}
+
+.table .btn-group a.btn-success:first-child:hover,
+.table .btn-group a.btn-success:first-child:focus,
+.table .btn-group a.btn-success:first-child:active {
+    background-color: #333333 !important;
+    border-color: #333333 !important;
+    color: #ffffff !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
